@@ -2,7 +2,7 @@
 
 deployment link : https://steady-ebon.vercel.app/
 
-video demo link : https://youtu.be/bKHDElOPBNI
+
 
 **Life-Aware Crypto Protection**
 
